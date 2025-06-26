@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind Css</title>
+    <link href="outputTailwind.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+     <div class="flex h-screen w-screen items-center justify-center">
+    <button id="myElement" class="cursor-pointer">
+      <div
+        class="h-fit w-fit rounded-3xl bg-red-600 p-10 text-center font-semibold text-white"
+      >
+        animation
+      </div>
+    </button>
+    <div
+      id="slideover"
+      class="absolute bottom-100 hidden h-92 w-48 -translate-y-full bg-green-600 transition-all duration-300 ease-out"
+    ></div>
+    <button><div id="button-hover-p" class="cursor-pointer p-5 text-white text-semibold bg-black">clicks me!</div></button>
+    <div id="modal-res-pop" class="bg-blue-600 absolute inset-0 -z-10 hidden"></div>
+    <script src="conduct.js"></script>
+  </body>
+</html>
