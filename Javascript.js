@@ -161,6 +161,8 @@ document.addEventListener("DOMContentLoaded", () => {
   window.addEventListener("resize", handleResponsiveBehavior);
 });
 
+// JQUERY LINE CODE!
+
 $(window).scroll(function () {
   if ($(this).scrollTop() > 10) {
     $("#sticky-navbar").addClass(
@@ -171,11 +173,29 @@ $(window).scroll(function () {
   }
 });
 
+$(".rotate-respon").click(function () {
+  $(this).toggleClass("down");
+});
+
 document.addEventListener("DOMContentLoaded", () => {
   const wrapper = document.getElementById("toggle-wrapper");
   const burger = document.getElementById("burgers-toggle");
   const cross = document.getElementById("cross-toggle");
   const menu = document.getElementById("navbar-menu");
+  const hoverP = document.getElementById("button-hover-p");
+  const modalRespop = document.getElementById("modal-res-pop");
+  const modalRessol = document.getElementById("modal-res-sol");
+  const hoverS = document.getElementById("button-hover-s");
+  const modalResource = document.getElementById("modal-res-source");
+  const hoverR = document.getElementById("button-hover-r");
+  const navbarTop = document.getElementById("myTopnav");
+  const allButtons = [hoverS, hoverR, hoverP];
+  const allModals = [modalRessol, modalResource, modalRespop];
+  const arrowP = document.getElementById("arrow-p");
+  const arrowS = document.getElementById("arrow-s");
+  const arrowR = document.getElementById("arrow-r");
+  const allArrows = [arrowS, arrowR, arrowP];
+  const body = document.getElementById("body-id");
 
   // Single click handler for both icons
   wrapper.addEventListener("click", function (e) {
@@ -186,7 +206,7 @@ document.addEventListener("DOMContentLoaded", () => {
     cross.classList.toggle("invisible");
 
     // --- MODIFIED CODE START ---
-
+    body.classList.toggle("overflow-hidden");
     // Toggle opacity and visibility (this remains the same)
     menu.classList.toggle("invisible");
 
@@ -198,13 +218,61 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // --- MODIFIED CODE END ----
   });
-
-  document.addEventListener("DOMContentLoaded", () => {
-    const button = document.getElementById("button-hover-p");
-    const msg = document.getElementById("modal-res-pop");
-
-    button.addEventListener("click", () => {
-      msg.classList.toggle("hidden");
+  function resetToDesktopState() {
+    // Hide every modal submenu
+    allModals.forEach((modal) => {
+      modal.classList.add("hidden");
     });
+    // Reset the navbar's height
+    navbarTop.style.height = null;
+  }
+  window.addEventListener("resize", () => {
+    if (window.innerWidth >= 1249) {
+      resetToDesktopState();
+    }
   });
+
+  // --- The main logic for handling clicks on EACH button ---
+  function setupNavButton(button, modal) {
+    button.addEventListener("click", () => {
+      // First, check for screen size. If too wide, do nothing.
+      if (window.innerWidth >= 1249) {
+        return;
+      }
+
+      // Check if the modal we are about to open was *already* open.
+      // We do this BEFORE we close everything.
+      const isAlreadyOpen = !modal.classList.contains("hidden");
+
+      // Always reset the state first. This closes any other open menu.
+      resetToDesktopState();
+
+      // If the menu we clicked was NOT already open, then open it.
+      // This creates a clean "toggle" effect. Clicking an open menu will now just close it.
+      if (!isAlreadyOpen) {
+        modal.classList.remove("hidden"); // Show the correct modal
+        navbarTop.style.height = "88vh"; // Expand the navbar
+        // navbarTop.style.width = "88vw";
+      } else if (!isAlreadyOpen && window.innerWidth <= 999) {
+        modal.classList.remove("hidden");
+        // navbarTop.style.height = "100vh";
+      }
+    });
+  }
+
+  // --- Attach the logic to each button/modal pair ---
+  setupNavButton(hoverS, modalRessol, arrowS);
+  setupNavButton(hoverR, modalResource, arrowR);
+  setupNavButton(hoverP, modalRespop, arrowP);
+  if (window.innerWidth <= 1249) {
+    hoverP.addEventListener("click", () => {
+      hoverP.classList.toggle("rotate-respon");
+    });
+    hoverR.addEventListener("click", () => {
+      hoverR.classList.toggle("rotate-respon");
+    });
+    hoverS.addEventListener("click", () => {
+      hoverS.classList.toggle("rotate-respon");
+    });
+  }
 });

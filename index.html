@@ -12,7 +12,7 @@
       rel="stylesheet"
     />
   </head>
-  <body class="font-sans capitalize">
+  <body id="body-id" class="mid:overflow-auto font-sans capitalize">
     <header>
       <div
         id="sticky-navbar"
@@ -20,7 +20,7 @@
       >
         <div
           id="navbar-hover"
-          class="mid:h-full mid:container grid grid-cols-7 items-center gap-1 px-10"
+          class="mid:h-full mid:container phonesm:px-5 relative grid h-20 grid-cols-7 items-center gap-1 sm:px-10"
         >
           <div class="mid:col-span-1 z-20 col-span-7">
             <div class="flex items-center justify-between py-6">
@@ -46,13 +46,16 @@
           </div>
           <div
             id="navbar-menu"
-            class="mid:col-span-6 mid:block mid:static mid:p-0 mid:translate-0 mid:opacity-100 mid:scale-none mid:visible invisible absolute -top-83 left-0 z-20 col-span-7 w-full translate-y-full scale-0 bg-white px-10 opacity-0 transition-all duration-300 ease-out"
+            class="mid:col-span-6 mid:block mid:static mid:p-0 mid:translate-0 mid:opacity-100 mid:scale-none mid:visible phonesm:px-3 invisible absolute inset-0 left-0 z-20 col-span-7 w-full translate-y-full scale-0 bg-white opacity-0 transition-all duration-300 ease-out lg:px-10"
           >
-            <div id="myTopnav">
+            <div
+              id="myTopnav"
+              class="mid:h-auto mid:overflow-hidden h-110 overflow-x-hidden overflow-y-scroll bg-white"
+            >
               <nav
-                class="mid:flex-row mid:items-center mid:justify-between items-left flex flex-col justify-start"
+                class="mid:flex-row mid:items-center mid:justify-between items-left relative flex flex-col justify-start"
               >
-                <div class="items-center">
+                <div class="relative items-center">
                   <div id="" class="group mid:hidden flex items-center">
                     <a href="#" id="" class="absolute z-10 mx-3 pb-2 pl-2">
                       <i class="fa-solid fa-lg fa-magnifying-glass"></i>
@@ -66,11 +69,11 @@
                     />
                   </div>
                   <ul
-                    class="mid:justify-between mid:flex-row mid:text-sm mid:h-full flex h-full flex-col justify-around text-lg font-medium"
+                    class="mid:justify-between mid:flex-row mid:text-sm mid:h-full phonesm:text-sm relative flex h-full flex-col justify-around bg-white font-medium md:text-base"
                   >
                     <li
                       id="button-hover-p"
-                      class="group mid:my-0 mx-2 my-3 flex items-center justify-between hover:text-blue-600"
+                      class="group mid:my-0 relative mx-2 my-3 flex items-center justify-between hover:text-blue-600"
                     >
                       <a
                         href="#"
@@ -78,9 +81,150 @@
                         >product</a
                       >
                       <i
-                        class="fa-solid fa-arrow-down fa-sm transition-all delay-100 duration-100 ease-in-out group-hover:rotate-180"
+                        id="arrow-p"
+                        class="fa-solid fa-arrow-down fa-sm mid:group-hover:rotate-180 transition-all delay-100 duration-100 ease-in-out group-[.rotate-respon]:rotate-180"
                       >
                       </i>
+                    </li>
+                    <li
+                      id="modal-res-pop"
+                      class="container-mid mid:hidden mid:w-0 hidden md:p-0 lg:p-0"
+                    >
+                      <div
+                        class="mid:left-40 right-50 z-100 mx-auto grid grid-cols-6 gap-1 rounded-b-3xl text-sm font-semibold 2xl:left-44"
+                      >
+                        <h5 class="mid:px-0 phonesm:p-0 phonesm:py-5 md:p-4">
+                          industries
+                        </h5>
+                        <div class="col-span-6 flex flex-col justify-start">
+                          <div
+                            class="phonesm:flex-col phonesm:items-start phonesm:py-0 flex md:flex-row md:items-center md:justify-between md:py-5 md:pl-5"
+                          >
+                            <a href="#">
+                              <h6
+                                class="mid:m-3 mid:my-5 mid:p-3 mid:w-auto w-92 rounded-lg hover:bg-gray-200"
+                              >
+                                <i class="fa-solid fa-xl fa-pen-ruler mr-2"></i
+                                >agencies
+                              </h6>
+                            </a>
+                            <a href="#">
+                              <h6
+                                class="mid:mx-3 mid:p-3 phonesm:my-5 w-92 rounded-lg hover:bg-gray-200"
+                              >
+                                <i
+                                  class="fa-solid fa-xl fa-basket-shopping mr-2"
+                                ></i
+                                >ecommerce
+                              </h6>
+                            </a>
+                            <a href="#">
+                              <h6
+                                class="mid:mx-3 mid:my-5 mid:p-3 mid:w-auto w-92 rounded-lg hover:bg-gray-200"
+                              >
+                                <i
+                                  class="fa-solid fa-xl fa-window-maximize mr-2"
+                                ></i
+                                >saaS
+                              </h6>
+                            </a>
+                          </div>
+                          <div
+                            class="phonesm:my-5 phonesm:flex-col phonesm:items-start phonesm:py-0 flex md:my-5 md:flex-row md:items-center md:justify-between md:py-0 md:pl-5"
+                          >
+                            <a href="#">
+                              <h6 class="w-92 rounded-lg hover:bg-gray-200">
+                                <i class="fa-solid fa-xl fa-shop mr-2"></i>small
+                                business
+                              </h6>
+                            </a>
+                            <a href="#" class="phonesm:my-5">
+                              <h6 class="w-92 rounded-lg hover:bg-gray-200">
+                                <i class="fa-solid fa-xl fa-comments mr-2"></i
+                                >b2b marketing
+                              </h6>
+                            </a>
+                            <a href="#">
+                              <h6 class="w-92 rounded-lg hover:bg-gray-200">
+                                <i class="fa-solid fa-xl fa-suitcase mr-2"></i
+                                >service spesialist
+                              </h6>
+                            </a>
+                          </div>
+                        </div>
+                        <div class="col-span-6">
+                          <h5 class="mid:px-0 md:p-4">use cases</h5>
+                          <div
+                            class="phonesm:flex phonesm:flex-col justify-between py-5 md:flex-row md:items-center md:pl-5"
+                          >
+                            <a href="#">
+                              <h6 class="w-92 rounded-lg hover:bg-gray-200">
+                                <i
+                                  class="fa-solid fa-xl fa-arrow-pointer mr-2"
+                                ></i
+                                >PPC
+                              </h6>
+                            </a>
+                            <a href="#" class="my-5">
+                              <h6 class="w-92 rounded-lg hover:bg-gray-200">
+                                <i
+                                  class="fa-solid fa-xl fa-tablet-screen-button mr-2"
+                                ></i
+                                >social ads
+                              </h6>
+                            </a>
+                            <a href="#">
+                              <h6 class="w-92 rounded-lg hover:bg-gray-200">
+                                <i class="fa-solid fa-xl fa-envelope mr-2"></i
+                                >email marketing
+                              </h6>
+                            </a>
+                          </div>
+                          <div
+                            class="phonesm:ml-0 phonesm:py-0 md:ml-4 md:py-5 md:pl-0"
+                          >
+                            <a href="#">
+                              <h6 class="w-92 rounded-lg hover:bg-gray-200">
+                                <i class="fa-solid fa-xl fa-star mr-2"></i>lead
+                                generation
+                              </h6>
+                            </a>
+                          </div>
+                        </div>
+                        <div
+                          class="phonesm:flex-col-reverse col-span-6 my-10 flex items-center justify-end rounded-2xl bg-gray-100 p-10 md:flex-row-reverse"
+                        >
+                          <div
+                            class="phonesm:mt-5 flex w-full flex-col sm:items-start"
+                          >
+                            <h5 class="text-lg">
+                              flexible limits and extra support
+                            </h5>
+                            <p
+                              class="text-xs leading-6 text-gray-500 sm:my-2 md:my-5"
+                            >
+                              grow your marketing to any number of landing
+                              pages, visitors and conversions
+                            </p>
+                            <div class="flex items-center">
+                              <a
+                                href="#"
+                                class="phonesm:text-base text-xl text-blue-600"
+                              >
+                                learn more
+                                <i
+                                  class="fa-solid fa-lg fa-arrow-right-long px-1"
+                                ></i
+                              ></a>
+                            </div>
+                          </div>
+                          <img
+                            src="assets/background-with-white-walls-sky.jpg"
+                            alt=""
+                            class="rounded-xl sm:h-full sm:w-full md:mr-5 md:max-w-3xs"
+                          />
+                        </div>
+                      </div>
                     </li>
                     <li
                       id="button-hover-s"
@@ -92,8 +236,149 @@
                         >solutions</a
                       >
                       <i
-                        class="fa-solid fa-arrow-down fa-sm group-hover:rotate-180 group-hover:delay-100 group-hover:duration-100"
+                        id="arrow-s"
+                        class="fa-solid fa-arrow-down fa-sm mid:group-hover:rotate-180 transition-all delay-100 duration-100 ease-in-out group-[.rotate-respon]:rotate-180"
                       ></i>
+                    </li>
+                    <li
+                      id="modal-res-sol"
+                      class="container-mid mid:hidden mid:w-0 hidden md:p-0 lg:p-0"
+                    >
+                      <div
+                        class="mid:left-40 right-50 z-100 mx-auto grid grid-cols-6 gap-1 rounded-b-3xl text-sm font-semibold 2xl:left-44"
+                      >
+                        <h5 class="mid:px-0 phonesm:p-0 phonesm:py-5 md:p-4">
+                          industries
+                        </h5>
+                        <div class="col-span-6 flex flex-col justify-start">
+                          <div
+                            class="phonesm:flex-col phonesm:items-start phonesm:py-0 flex md:flex-row md:items-center md:justify-between md:py-5 md:pl-5"
+                          >
+                            <a href="#">
+                              <h6
+                                class="mid:m-3 mid:my-5 mid:p-3 mid:w-auto w-92 rounded-lg hover:bg-gray-200"
+                              >
+                                <i class="fa-solid fa-xl fa-pen-ruler mr-2"></i
+                                >agencies
+                              </h6>
+                            </a>
+                            <a href="#">
+                              <h6
+                                class="mid:mx-3 mid:p-3 phonesm:my-5 w-92 rounded-lg hover:bg-gray-200"
+                              >
+                                <i
+                                  class="fa-solid fa-xl fa-basket-shopping mr-2"
+                                ></i
+                                >ecommerce
+                              </h6>
+                            </a>
+                            <a href="#">
+                              <h6
+                                class="mid:mx-3 mid:my-5 mid:p-3 mid:w-auto w-92 rounded-lg hover:bg-gray-200"
+                              >
+                                <i
+                                  class="fa-solid fa-xl fa-window-maximize mr-2"
+                                ></i
+                                >saaS
+                              </h6>
+                            </a>
+                          </div>
+                          <div
+                            class="phonesm:my-5 phonesm:flex-col phonesm:items-start phonesm:py-0 flex md:my-5 md:flex-row md:items-center md:justify-between md:py-0 md:pl-5"
+                          >
+                            <a href="#">
+                              <h6 class="w-92 rounded-lg hover:bg-gray-200">
+                                <i class="fa-solid fa-xl fa-shop mr-2"></i>small
+                                business
+                              </h6>
+                            </a>
+                            <a href="#" class="phonesm:my-5">
+                              <h6 class="w-92 rounded-lg hover:bg-gray-200">
+                                <i class="fa-solid fa-xl fa-comments mr-2"></i
+                                >b2b marketing
+                              </h6>
+                            </a>
+                            <a href="#">
+                              <h6 class="w-92 rounded-lg hover:bg-gray-200">
+                                <i class="fa-solid fa-xl fa-suitcase mr-2"></i
+                                >service spesialist
+                              </h6>
+                            </a>
+                          </div>
+                        </div>
+                        <div class="col-span-6">
+                          <h5 class="mid:px-0 md:p-4">use cases</h5>
+                          <div
+                            class="phonesm:flex phonesm:flex-col justify-between py-5 md:flex-row md:items-center md:pl-5"
+                          >
+                            <a href="#">
+                              <h6 class="w-92 rounded-lg hover:bg-gray-200">
+                                <i
+                                  class="fa-solid fa-xl fa-arrow-pointer mr-2"
+                                ></i
+                                >PPC
+                              </h6>
+                            </a>
+                            <a href="#" class="my-5">
+                              <h6 class="w-92 rounded-lg hover:bg-gray-200">
+                                <i
+                                  class="fa-solid fa-xl fa-tablet-screen-button mr-2"
+                                ></i
+                                >social ads
+                              </h6>
+                            </a>
+                            <a href="#">
+                              <h6 class="w-92 rounded-lg hover:bg-gray-200">
+                                <i class="fa-solid fa-xl fa-envelope mr-2"></i
+                                >email marketing
+                              </h6>
+                            </a>
+                          </div>
+                          <div
+                            class="phonesm:ml-0 phonesm:py-0 md:ml-4 md:py-5 md:pl-0"
+                          >
+                            <a href="#">
+                              <h6 class="w-92 rounded-lg hover:bg-gray-200">
+                                <i class="fa-solid fa-xl fa-star mr-2"></i>lead
+                                generation
+                              </h6>
+                            </a>
+                          </div>
+                        </div>
+                        <div
+                          class="phonesm:flex-col-reverse col-span-6 my-10 flex items-center justify-end rounded-2xl bg-gray-100 p-10 md:flex-row-reverse"
+                        >
+                          <div
+                            class="phonesm:mt-5 flex w-full flex-col sm:items-start"
+                          >
+                            <h5 class="text-lg">
+                              flexible limits and extra support
+                            </h5>
+                            <p
+                              class="text-xs leading-6 text-gray-500 sm:my-2 md:my-5"
+                            >
+                              grow your marketing to any number of landing
+                              pages, visitors and conversions
+                            </p>
+                            <div class="flex items-center">
+                              <a
+                                href="#"
+                                class="phonesm:text-base text-xl text-blue-600"
+                              >
+                                learn more
+                                <i
+                                  class="fa-solid fa-lg fa-arrow-right-long px-1"
+                                ></i
+                              ></a>
+                            </div>
+                          </div>
+                          <img
+                            src="assets/background-with-white-walls-sky.jpg"
+                            alt=""
+                            class="rounded-xl sm:h-full sm:w-full md:mr-5 md:max-w-3xs"
+                          />
+                        </div>
+                      </div>
                     </li>
                     <li
                       class="mid:my-0 mx-2 my-3 flex items-center justify-between hover:text-blue-600"
@@ -114,8 +399,149 @@
                         >resources</a
                       >
                       <i
-                        class="fa-solid fa-arrow-down fa-sm group-hover:rotate-180 group-hover:delay-100 group-hover:duration-100"
+                        id="arrow-r"
+                        class="fa-solid fa-arrow-down fa-sm mid:group-hover:rotate-180 transition-all delay-100 duration-100 ease-in-out group-[.rotate-respon]:rotate-180"
                       ></i>
+                    </li>
+                    <li
+                      id="modal-res-source"
+                      class="container-mid mid:hidden mid:w-0 hidden md:p-0 lg:p-0"
+                    >
+                      <div
+                        class="mid:left-40 right-50 z-100 mx-auto grid grid-cols-6 gap-1 rounded-b-3xl text-sm font-semibold 2xl:left-44"
+                      >
+                        <h5 class="mid:px-0 phonesm:p-0 phonesm:py-5 md:p-4">
+                          industries
+                        </h5>
+                        <div class="col-span-6 flex flex-col justify-start">
+                          <div
+                            class="phonesm:flex-col phonesm:items-start phonesm:py-0 flex md:flex-row md:items-center md:justify-between md:py-5 md:pl-5"
+                          >
+                            <a href="#">
+                              <h6
+                                class="mid:m-3 mid:my-5 mid:p-3 mid:w-auto w-92 rounded-lg hover:bg-gray-200"
+                              >
+                                <i class="fa-solid fa-xl fa-pen-ruler mr-2"></i
+                                >agencies
+                              </h6>
+                            </a>
+                            <a href="#">
+                              <h6
+                                class="mid:mx-3 mid:p-3 phonesm:my-5 w-92 rounded-lg hover:bg-gray-200"
+                              >
+                                <i
+                                  class="fa-solid fa-xl fa-basket-shopping mr-2"
+                                ></i
+                                >ecommerce
+                              </h6>
+                            </a>
+                            <a href="#">
+                              <h6
+                                class="mid:mx-3 mid:my-5 mid:p-3 mid:w-auto w-92 rounded-lg hover:bg-gray-200"
+                              >
+                                <i
+                                  class="fa-solid fa-xl fa-window-maximize mr-2"
+                                ></i
+                                >saaS
+                              </h6>
+                            </a>
+                          </div>
+                          <div
+                            class="phonesm:my-5 phonesm:flex-col phonesm:items-start phonesm:py-0 flex md:my-5 md:flex-row md:items-center md:justify-between md:py-0 md:pl-5"
+                          >
+                            <a href="#">
+                              <h6 class="w-92 rounded-lg hover:bg-gray-200">
+                                <i class="fa-solid fa-xl fa-shop mr-2"></i>small
+                                business
+                              </h6>
+                            </a>
+                            <a href="#" class="phonesm:my-5">
+                              <h6 class="w-92 rounded-lg hover:bg-gray-200">
+                                <i class="fa-solid fa-xl fa-comments mr-2"></i
+                                >b2b marketing
+                              </h6>
+                            </a>
+                            <a href="#">
+                              <h6 class="w-92 rounded-lg hover:bg-gray-200">
+                                <i class="fa-solid fa-xl fa-suitcase mr-2"></i
+                                >service spesialist
+                              </h6>
+                            </a>
+                          </div>
+                        </div>
+                        <div class="col-span-6">
+                          <h5 class="mid:px-0 md:p-4">use cases</h5>
+                          <div
+                            class="phonesm:flex phonesm:flex-col justify-between py-5 md:flex-row md:items-center md:pl-5"
+                          >
+                            <a href="#">
+                              <h6 class="w-92 rounded-lg hover:bg-gray-200">
+                                <i
+                                  class="fa-solid fa-xl fa-arrow-pointer mr-2"
+                                ></i
+                                >PPC
+                              </h6>
+                            </a>
+                            <a href="#" class="my-5">
+                              <h6 class="w-92 rounded-lg hover:bg-gray-200">
+                                <i
+                                  class="fa-solid fa-xl fa-tablet-screen-button mr-2"
+                                ></i
+                                >social ads
+                              </h6>
+                            </a>
+                            <a href="#">
+                              <h6 class="w-92 rounded-lg hover:bg-gray-200">
+                                <i class="fa-solid fa-xl fa-envelope mr-2"></i
+                                >email marketing
+                              </h6>
+                            </a>
+                          </div>
+                          <div
+                            class="phonesm:ml-0 phonesm:py-0 md:ml-4 md:py-5 md:pl-0"
+                          >
+                            <a href="#">
+                              <h6 class="w-92 rounded-lg hover:bg-gray-200">
+                                <i class="fa-solid fa-xl fa-star mr-2"></i>lead
+                                generation
+                              </h6>
+                            </a>
+                          </div>
+                        </div>
+                        <div
+                          class="phonesm:flex-col-reverse col-span-6 my-10 flex items-center justify-end rounded-2xl bg-gray-100 p-10 md:flex-row-reverse"
+                        >
+                          <div
+                            class="phonesm:mt-5 flex w-full flex-col sm:items-start"
+                          >
+                            <h5 class="text-lg">
+                              flexible limits and extra support
+                            </h5>
+                            <p
+                              class="text-xs leading-6 text-gray-500 sm:my-2 md:my-5"
+                            >
+                              grow your marketing to any number of landing
+                              pages, visitors and conversions
+                            </p>
+                            <div class="flex items-center">
+                              <a
+                                href="#"
+                                class="phonesm:text-base text-xl text-blue-600"
+                              >
+                                learn more
+                                <i
+                                  class="fa-solid fa-lg fa-arrow-right-long px-1"
+                                ></i
+                              ></a>
+                            </div>
+                          </div>
+                          <img
+                            src="assets/background-with-white-walls-sky.jpg"
+                            alt=""
+                            class="rounded-xl sm:h-full sm:w-full md:mr-5 md:max-w-3xs"
+                          />
+                        </div>
+                      </div>
                     </li>
                     <li
                       class="mid:my-0 mx-2 my-3 flex items-center justify-between hover:text-blue-600"
@@ -129,7 +555,7 @@
                   </ul>
                 </div>
                 <div
-                  class="mid:py-0 mid:text-sm text-md flex items-center gap-3 py-4"
+                  class="mid:py-0 mid:text-sm text-md relative flex items-center gap-3 py-4"
                 >
                   <div
                     id="search-container"
@@ -148,13 +574,13 @@
                   </div>
                   <a
                     href="#"
-                    class="mid:w-auto mid:mx-2 mid:p-2 mid:px-5 w-full rounded-3xl border-3 border-blue-600 p-3 text-center font-semibold text-blue-600 delay-100 duration-200 hover:border-blue-800 hover:bg-blue-800 hover:text-white"
+                    class="mid:w-auto mid:mx-2 mid:p-2 phonesm:text-xs mid:px-5 phonelg:text-base w-full rounded-3xl border-3 border-blue-600 p-3 text-center font-semibold text-blue-600 delay-100 duration-200 hover:border-blue-800 hover:bg-blue-800 hover:text-white"
                   >
                     login
                   </a>
                   <a
                     href="#"
-                    class="mid:w-auto mid:p-2 mid:px-5 w-full rounded-3xl border-3 border-blue-600 bg-blue-600 p-3 text-center font-semibold text-white delay-100 duration-200 hover:border-blue-800 hover:bg-blue-800"
+                    class="mid:w-auto phonesm:text-xs mid:p-2 mid:px-5 phonelg:text-base w-full rounded-3xl border-3 border-blue-600 bg-blue-600 p-3 text-center font-semibold text-white delay-100 duration-200 hover:border-blue-800 hover:bg-blue-800"
                   >
                     start building for free</a
                   >
@@ -175,27 +601,27 @@
                 <i class="fa-solid fa-xl fa-pen-ruler mr-2"></i>agencies
               </h6>
             </a>
-            <a href="">
+            <a href="#">
               <h6 class="mx-3 rounded-lg p-3 hover:bg-gray-200">
                 <i class="fa-solid fa-xl fa-basket-shopping mr-2"></i>ecommerce
               </h6>
             </a>
-            <a href="">
+            <a href="#">
               <h6 class="mx-3 my-5 rounded-lg p-3 hover:bg-gray-200">
                 <i class="fa-solid fa-xl fa-window-maximize mr-2"></i>saaS
               </h6>
             </a>
-            <a href="">
+            <a href="#">
               <h6 class="mx-3 my-1 rounded-lg p-3 hover:bg-gray-200">
                 <i class="fa-solid fa-xl fa-shop mr-2"></i>small business
               </h6>
             </a>
-            <a href="">
+            <a href="#">
               <h6 class="mx-3 mt-5 rounded-lg p-3 hover:bg-gray-200">
                 <i class="fa-solid fa-xl fa-comments mr-2"></i>b2b marketing
               </h6>
             </a>
-            <a href="">
+            <a href="#">
               <h6 class="mx-3 mt-5 rounded-lg p-3 hover:bg-gray-200">
                 <i class="fa-solid fa-xl fa-suitcase mr-2"></i>service
                 spesialist
@@ -204,23 +630,23 @@
           </div>
           <div class="col-span-3 px-6">
             <h5 class="px-2">use cases</h5>
-            <a href="">
+            <a href="#">
               <h6 class="my-5 rounded-lg p-3 hover:bg-gray-200">
                 <i class="fa-solid fa-xl fa-arrow-pointer mr-2"></i>PPC
               </h6>
             </a>
-            <a href="">
+            <a href="#">
               <h6 class="my-5 rounded-lg p-3 hover:bg-gray-200">
                 <i class="fa-solid fa-xl fa-tablet-screen-button mr-2"></i
                 >social ads
               </h6>
             </a>
-            <a href="">
+            <a href="#">
               <h6 class="my-5 rounded-lg p-3 hover:bg-gray-200">
                 <i class="fa-solid fa-xl fa-envelope mr-2"></i>email marketing
               </h6>
             </a>
-            <a href="">
+            <a href="#">
               <h6 class="my-5 rounded-lg p-3 hover:bg-gray-200">
                 <i class="fa-solid fa-xl fa-star mr-2"></i>lead generation
               </h6>
@@ -251,11 +677,13 @@
       </div>
     </header>
     <tbody>
-      <section class="container my-10 p-20">
+      <section
+        class="phonesm:py-20 phonesm:px-3 phonesm:mt-0 container md:mt-10 lg:p-20"
+      >
         <div class="text-center">
           <div>
-            <div class="flex flex-row justify-center">
-              <div class="flex items-center justify-center px-7">
+            <div class="phonesm:flex-col flex justify-center md:flex-row">
+              <div class="phonesm:py-3 flex items-center justify-center px-3">
                 <img src="./assets/app-store.png" alt="" />
                 <div class="px-2">
                   <i class="fa-solid fa-star"></i>
@@ -266,7 +694,7 @@
                 </div>
                 <p>4.5 (256 reviews)</p>
               </div>
-              <div class="flex items-center justify-center px-7">
+              <div class="flex items-center justify-center px-3">
                 <img src="./assets/google-play.png" alt="" />
                 <div class="px-2">
                   <i class="fa-solid fa-star"></i>
@@ -279,37 +707,39 @@
               </div>
             </div>
             <div class="flex flex-col justify-center">
-              <h1 class="p-8 text-5xl font-medium">
+              <h1
+                class="phonesm:text-3xl py-8 font-medium md:p-8 md:text-4xl lg:text-5xl"
+              >
                 launch faster. convert more.
               </h1>
-              <div class="flex justify-center">
-                <p class="w-200">
+              <div class="md:px-40 lg:px-50">
+                <p class="phonesm:text-sm w-full lg:text-base">
                   Generate more leads and sales with Unbounce, the leading
                   landing page platform built for marketers and agencies.
                   Leverage AI-driven insights powered by billions of conversions
-                  to deliver better results—without increa sing your budget or
+                  to deliver better results—without increasing your budget or
                   team size.
                 </p>
               </div>
             </div>
-            <div class="flex justify-center">
-              <div class="p-5 text-center">
+            <div class="-gap-50 grid grid-cols-10">
+              <div class="col-span-3 p-5 text-center lg:col-span-2">
                 <i class="fa-solid fa-2x fa-arrows-to-dot m-5"></i>
                 <h6 class="text-xs">drag and drop builder</h6>
               </div>
-              <div class="p-5 text-center">
+              <div class="col-span-4 p-5 text-center lg:col-span-2">
                 <i class="fa-regular fa-2x fa fa-images m-5"></i>
                 <h6 class="text-xs">no-Code A/B testing</h6>
               </div>
-              <div class="p-5 text-center">
+              <div class="col-span-3 p-5 text-center lg:col-span-2">
                 <i class="fa-solid fa-2x fa-pencil m-5"></i>
                 <h6 class="text-xs">AI Copywriting</h6>
               </div>
-              <div class="p-5 text-center">
+              <div class="col-span-5 p-5 text-center lg:col-span-2">
                 <i class="fa-solid fa-2x fa-chart-pie m-5"></i>
                 <h6 class="text-xs">real time analytics</h6>
               </div>
-              <div class="p-5 text-center">
+              <div class="col-span-5 p-5 text-center lg:col-span-2">
                 <i class="fa-solid fa-2x fa-arrow-pointer m-5"></i>
                 <h6 class="text-xs">drag and drop builder</h6>
               </div>
@@ -332,21 +762,27 @@
             />
           </div>
           <div class="flex flex-col justify-center">
-            <h1 class="py-8 text-4xl font-medium">
+            <h1
+              class="phonesm:text-3xl py-8 font-medium md:p-8 md:text-4xl lg:text-5xl"
+            >
               Convert more customers with one platform
             </h1>
-            <div class="flex justify-center pb-10">
-              <p class="w-200">
+            <div class="px-7 pb-7 md:px-40">
+              <p class="phonesm:text-sm w-full lg:text-base">
                 With Unbounce's no-code, AI-powered tools at your fingertips,
                 you can launch, A/B test, and optimize landing pages on your
                 own, in a single platform.
               </p>
             </div>
           </div>
-          <div class="grid grid-cols-9">
-            <div class="col-span-5 m-5 rounded-3xl bg-blue-100">
-              <div class="absolute w-120 p-10 text-start">
-                <h2 class="pb-3 text-2xl font-medium">
+          <div class="relative grid grid-cols-9 lg:my-5">
+            <div
+              class="phonesm:col-span-10 relative m-5 h-85 rounded-3xl bg-blue-100 lg:col-span-5"
+            >
+              <div
+                class="phonelg:w-100 relative z-10 max-w-max px-12 pt-6 pl-7 text-start lg:w-full lg:p-9"
+              >
+                <h2 class="phonelg:text-lg pb-3 font-medium lg:text-xl">
                   Build and test stunning pages without a single line of code
                 </h2>
                 <a
@@ -360,12 +796,16 @@
               <img
                 src="./assets/frame_1538229084.png"
                 alt=""
-                class="rounded-3xl"
+                class="object-contains absolute inset-0 z-0 h-full w-full rounded-3xl"
               />
             </div>
-            <div class="col-span-4 m-5 flex rounded-3xl bg-blue-100">
-              <div class="absolute p-10 text-start">
-                <h2 class="pb-3 text-2xl font-medium">A/B testing</h2>
+            <div
+              class="phonesm:col-span-10 relative m-5 h-85 rounded-3xl bg-blue-100 lg:col-span-4"
+            >
+              <div
+                class="mid:w-120 mid:p-9 relative p-10 px-12 pt-6 pl-7 text-start"
+              >
+                <h2 class="pb-3 text-xl font-medium">A/B testing</h2>
                 <a
                   href="#"
                   class="font-semibold text-black delay-100 duration-200 hover:font-bold"
@@ -377,14 +817,18 @@
               <img
                 src="./assets/frame_1538229081.png"
                 alt=""
-                class="rounded-3xl"
+                class="absolute inset-0 h-full w-full rounded-3xl object-contain object-bottom"
               />
             </div>
           </div>
-          <div class="grid grid-cols-9">
-            <div class="col-span-4 m-5 flex rounded-3xl bg-blue-100">
-              <div class="absolute p-10 text-start">
-                <h2 class="pb-3 text-2xl font-medium">A/B testing</h2>
+          <div class="relative grid grid-cols-9 lg:my-5">
+            <div
+              class="phonesm:col-span-10 relative m-5 h-85 rounded-3xl bg-blue-100 lg:col-span-4"
+            >
+              <div
+                class="mid:w-120 mid:p-9 relative p-10 px-12 pt-6 pl-7 text-start"
+              >
+                <h2 class="pb-3 text-xl font-medium">A/B testing</h2>
                 <a
                   href="#"
                   class="font-semibold text-black delay-100 duration-200 hover:font-bold"
@@ -396,12 +840,16 @@
               <img
                 src="./assets/frame_1538229081.png"
                 alt=""
-                class="rounded-3xl"
+                class="absolute inset-0 h-full w-full rounded-3xl object-contain object-bottom"
               />
             </div>
-            <div class="col-span-5 m-5 rounded-3xl bg-blue-100">
-              <div class="absolute w-120 p-10 text-start">
-                <h2 class="pb-3 text-2xl font-medium">
+            <div
+              class="phonesm:col-span-10 relative m-5 h-85 rounded-3xl bg-blue-100 lg:col-span-5"
+            >
+              <div
+                class="phonelg:w-100 relative z-10 w-full max-w-max px-12 pt-6 pl-7 text-start lg:w-100 lg:p-9"
+              >
+                <h2 class="phonelg:text-lg pb-3 font-medium lg:text-xl">
                   Build and test stunning pages without a single line of code
                 </h2>
                 <a
@@ -415,37 +863,45 @@
               <img
                 src="./assets/frame_1538229084.png"
                 alt=""
-                class="rounded-3xl"
+                class="object-contains absolute inset-0 z-0 h-full w-full rounded-3xl"
               />
             </div>
           </div>
         </div>
       </section>
-      <section class="container">
-        <div class="flex flex-col justify-center pb-15">
-          <h1 class="py-8 text-center text-4xl font-medium">
+      <section
+        class="phonesm:py-20 phonesm:px-3 phonesm:mt-3 container md:mt-10 lg:p-20"
+      >
+        <div class="phonesm:pb-5 flex flex-col justify-center md:pb-7 lg:pb-15">
+          <h1
+            class="phonesm:text-3xl py-8 font-medium md:text-4xl lg:p-8 lg:text-center lg:text-5xl"
+          >
             Let AI and ML do the heavy lifting
           </h1>
-          <div class="flex justify-center">
-            <p class="w-200 text-center">
+          <div class="md:px-0 lg:px-70">
+            <p class="phonesm:text-sm w-full lg:text-center lg:text-base">
               Simplify your CRO and provide visitors with a better experience by
               using our AI tools and insights powered by over two billion
               conversions..
             </p>
           </div>
         </div>
-        <div class="grid grid-cols-10 gap-x-25">
-          <div class="col-span-6 flex flex-col justify-center">
+        <div class="grid grid-cols-10 md:gap-x-15 lg:gap-x-25">
+          <div
+            class="phonesm:hidden col-span-6 flex flex-col justify-center lg:block"
+          >
             <img
               src="./assets/Frame-1538229135.png"
               alt=""
               class="max-w-full rounded-3xl"
             />
           </div>
-          <div class="col-span-4 flex flex-col justify-center">
+          <div
+            class="phonesm:col-span-10 flex flex-col justify-center lg:col-span-4"
+          >
             <div class="flex flex-col justify-between">
               <div class="my-4">
-                <h1 class="my-4 text-3xl font-medium">
+                <h1 class="phonesm:text-2xl my-4 font-medium md:text-3xl">
                   Convert more in a few clicks
                 </h1>
                 <p class="text-sm/6 font-medium">
@@ -455,7 +911,7 @@
                 </p>
               </div>
               <div class="my-4">
-                <h1 class="my-4 text-3xl font-medium">
+                <h1 class="phonesm:text-2xl my-4 font-medium md:text-3xl">
                   Push for peak performance
                 </h1>
                 <p class="text-sm/6 font-medium">
@@ -465,7 +921,9 @@
                 </p>
               </div>
               <div class="my-4">
-                <h1 class="my-4 text-3xl font-medium">Get audience insights</h1>
+                <h1 class="phonesm:text-2xl my-4 font-medium md:text-3xl">
+                  Get audience insights
+                </h1>
                 <p class="text-sm/6 font-medium">
                   Smart Traffic (AI optimization) helps you identify new channel
                   and audience opportunities so you don’t waste time wondering
@@ -474,13 +932,24 @@
               </div>
             </div>
           </div>
+          <div
+            class="phonesm:block col-span-10 flex flex-col justify-center lg:hidden"
+          >
+            <img
+              src="./assets/Frame-1538229135.png"
+              alt=""
+              class="max-w-full rounded-3xl"
+            />
+          </div>
         </div>
-        <div class="flex flex-col justify-center py-15">
-          <h1 class="py-8 text-center text-4xl font-medium">
+        <div class="phonesm:pb-5 flex flex-col justify-center py-15">
+          <h1
+            class="phonesm:text-3xl py-8 font-medium md:text-4xl lg:p-8 lg:text-center lg:text-5xl"
+          >
             Why marketers love Unbounce
           </h1>
-          <div class="flex justify-center">
-            <p class="w-200 text-center">
+          <div class="md:px-0 lg:px-70">
+            <p class="phonesm:text-sm w-full lg:text-center lg:text-base">
               Unbounce is great for marketers across all industries and teams of
               any size (including solo marketers), but there are a few that
               really love Unbounce.
@@ -488,11 +957,15 @@
           </div>
         </div>
         <div class="grid grid-cols-6">
-          <div class="col-span-2">
-            <div class="p-8">
+          <div
+            class="phonesm:col-span-6 phonesm:py-7 md:col-span-3 lg:col-span-2 lg:py-0"
+          >
+            <div class="md:p-3 lg:p-8">
               <img src="./assets/gc1.png" alt="" class="rounded-xl" />
               <div class="my-4">
-                <h1 class="mid:text-2xl my-6 text-3xl font-medium xl:text-3xl">
+                <h1
+                  class="mid:text-2xl phonesm:text-xl my-6 font-medium md:text-3xl"
+                >
                   SaaS businesses
                 </h1>
                 <p class="my-4 text-sm/6 font-medium">
@@ -513,11 +986,15 @@
               </div>
             </div>
           </div>
-          <div class="col-span-2">
-            <div class="p-8">
+          <div
+            class="phonesm:col-span-6 phonesm:py-7 md:col-span-3 lg:col-span-2 lg:py-0"
+          >
+            <div class="md:p-3 lg:p-8">
               <img src="./assets/gc-2.png" alt="" class="rounded-xl" />
               <div class="my-4">
-                <h1 class="mid:text-2xl my-6 text-3xl font-medium xl:text-3xl">
+                <h1
+                  class="mid:text-2xl phonesm:text-xl my-6 font-medium md:text-3xl"
+                >
                   Ecommerce stores
                 </h1>
                 <p class="my-4 text-sm/6 font-medium">
@@ -535,12 +1012,14 @@
               </div>
             </div>
           </div>
-          <div class="col-span-2">
-            <div class="p-8">
+          <div
+            class="phonesm:col-span-6 phonesm:py-7 md:col-start-2 md:col-end-6 lg:col-span-2 lg:py-0"
+          >
+            <div class="md:p-3 lg:p-8">
               <img src="./assets/gc3.png" alt="" class="rounded-xl" />
               <div class="my-4">
                 <h1
-                  class="mid:text-2xl my-6 text-3xl font-medium xl:text-2xl 2xl:text-2xl"
+                  class="mid:text-2xl phonesm:text-xl my-6 font-medium md:text-3xl"
                 >
                   Marketing agencies
                 </h1>
@@ -563,7 +1042,6 @@
         </div>
       </section>
     </tbody>
-    <div id="modal-res-pop" class="absolute inset-0 hidden bg-blue-600"></div>
     <script
       src="https://kit.fontawesome.com/c79461119e.js"
       crossorigin="anonymous"
